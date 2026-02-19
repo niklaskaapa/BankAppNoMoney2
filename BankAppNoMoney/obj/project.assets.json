@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney\\BankAppNoMoney\\BankAppNoMoney.csproj",
+      "projectUniqueName": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney2\\BankAppNoMoney\\BankAppNoMoney.csproj",
       "projectName": "BankAppNoMoney",
-      "projectPath": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney\\BankAppNoMoney\\BankAppNoMoney.csproj",
+      "projectPath": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney2\\BankAppNoMoney\\BankAppNoMoney.csproj",
       "packagesPath": "C:\\Users\\Niklas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney\\BankAppNoMoney\\obj\\",
+      "outputPath": "C:\\Users\\Niklas\\source\\repos\\BankAppNoMoney2\\BankAppNoMoney\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Niklas\\AppData\\Roaming\\NuGet\\NuGet.Config",

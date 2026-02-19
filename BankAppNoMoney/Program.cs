@@ -11,7 +11,10 @@ internal class Program
 
         new Bank().ShowBankMenu();
 
+        Console.WriteLine("Test CalculateBranch");
 
+
+        Console.WriteLine("Test");
 
     }
 }
